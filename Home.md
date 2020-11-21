@@ -1,5 +1,8 @@
 ### Welcome to the ykpilot wiki!
 
+last screen capture.
+https://youtu.be/qJ2uwE6OxPE
+
 ## Android installation:
 last release is always in ./apk directory of repository
 somtimes it is zip or apk :P read version build yymmdd.ext
