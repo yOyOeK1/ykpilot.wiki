@@ -17,7 +17,7 @@ RELAYS
 
 ACTUATOR
 
-  ( wire )
+  ( metal pin )
 
 WINDVANE
 
