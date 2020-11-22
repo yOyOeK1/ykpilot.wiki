@@ -33,7 +33,7 @@ TODO - Instead of relays controller with revers capability (PWM?)
 For nodeMCU
 there is a small thing :)
 It's running python interpreter so the code for it is in python.
-TODO - use others pins on nodeMCU and adc. [ battery voltage, yy nmea reader, stalk, .... ]
+TODO - use others pins on nodeMCU and adc. [ battery voltage, rpm's, ruder sensor, yy nmea reader, stalk, .... ]
 
 Windvane and tiler
 so it's my setup but. Wile rotating thenge black or grey autohelm or raymarine any thing what can spean steering wheal. Other contraptions ...
