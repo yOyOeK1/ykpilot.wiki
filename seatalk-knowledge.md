@@ -1,7 +1,7 @@
 According to Thomas Knauf SeaTalk Technical Reference. Bear for you for that !!
-idle is +12v
-mark 1 is 0v pulled down by sender
-all devices have pullup resistor so
+- idle is +12v
+- mark 1 is 0v pulled down by sender
+- all devices have pullup resistor so
 
 condensat
 
