@@ -36,6 +36,7 @@ It's running python interpreter so the code for it is in python.
 Pathing a mod on top of micropython firmware for esp8266 it's now working with software serial. C implementation with clock
 it's running at 115200 baud :) nice !
 bin file is in esp8266/firmware_modSoftUart  
+Used path for firmware came from https://github.com/ashareye/softuart
 
 good commands:
 esptool.py --port /dev/ttyUSB0 erase_flash
