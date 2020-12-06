@@ -7,7 +7,7 @@ PHONE
 
   ( WIFI )
 
-nodeMCU
+nodeMCU   ( wire software 115200 uart ) ardiuno uno 8x adc, 2 8 bit i/o 
 
   ( wire )
 
@@ -33,7 +33,23 @@ TODO - Instead of relays controller with revers capability (PWM?)
 For nodeMCU
 there is a small thing :)
 It's running python interpreter so the code for it is in python.
-TODO - use others pins on nodeMCU and adc. [ battery voltage, rpm's, ruder sensor, yy nmea reader, stalk, .... ]
+Pathing a mod on top of micropython firmware for esp8266 it's now working with software serial. C implementation with clock
+it's running at 115200 baud :) nice !
+bin file is in esp8266/firmware_modSoftUart  
+
+good commands:
+esptool.py --port /dev/ttyUSB0 erase_flash
+esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 ../firmware.bin
+mpfshell -o ttyUSB0 -c "put boot.py"
+picocom /dev/ttyUSB0 -b115200
+
+
+This setup is giving as a nice power !! ardiuno uno 8x adc, 2 8 bit i/o
+for now I have a plan to connect ardiuno to seatalk to get data from my depth sounder.
+esp8266 will by a router arduino converter seatalk 9bit to software uart to esp. 
+
+ardiuno is taking over off adc. [ battery voltage, oil pressure, water temperature, ruder sensor, ...]
+i/o [ bilgpump sensor, nmea, seatalk ( 200kOhm, 72kOhm ), .... ]
 
 Windvane and tiler
 so it's my setup but. Wile rotating thenge black or grey autohelm or raymarine any thing what can spean steering wheal. Other contraptions ...
@@ -41,3 +57,7 @@ Hydraulic setups
 TODO - feedback for tiler position and yy power consumption, end stops (simple)
 
 
+## Story:
+![](https://github.com/yOyOeK1/ykpilot/blob/KivyMD/hardware/01%20-%20esp8266%20gets%20software%20uart%20message.png)
+![](https://github.com/yOyOeK1/ykpilot/blob/KivyMD/hardware/02%20-%20arduino%20gets%20softuart%20message.png)
+![](https://github.com/yOyOeK1/ykpilot/blob/KivyMD/hardware/03%20-%20current%20connection%20settup.jpg)
