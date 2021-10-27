@@ -29,24 +29,25 @@ If button press and pilot was engaged it sands stand by command
 Led on arduino indicate button status to debug, led on pin 3 is showing pilon assunt status.
 
 On usb terminal help available:
-`
-  if( msg == "?"){
-    Serial.println(F("-------- help ---------"));
-    Serial.println(F("? - for help"));
-    Serial.println(F("-------- develop ---------"));
-    Serial.println(F("stq - ask all devices in seatalk to identyfy theme selfs")); 
-    Serial.println(F("2st:x,y,....., - send to seatalk"));
-    Serial.println(F("  examp: 2st:a4,2,0,0,0, - query for identyfy devices in network"));
-    Serial.println(F("  examp: 2st:20,1,85,0, - speed ower water 13.3 kts"));
-    Serial.println(F("echo:x - x is what to print on serial"));
-    Serial.println(F("lamp:x - x[0...3] is what to print on serial"));
-    Serial.println(F("echoC:x - x is what to print on serial with check sum"));    
-    Serial.println(F("ping - make ping pong on uart"));
-    Serial.println(F("led:x - [1|0] led on arduino"));
-    Serial.println(F("wait - wait 5 sec with led on"));    
-    Serial.println(F("t1 - send some water temp"));
-    Serial.println(F("d1 - send some depth"));
-`
+if( msg == "?"){
+-------- help ---------
+? - for help
+-------- develop ---------
+stq - ask all devices in seatalk to identyfy theme selfs 
+2st:x,y,....., - send to seatalk
+    examp: 2st:a4,2,0,0,0, - query for identyfy devices in network
+    examp: 2st:20,1,85,0, - speed ower water 13.3 kts
+echo:x - x is what to print on serial
+lamp:x - x[0...3] is what to print on serial
+echoC:x - x is what to print on serial with check sum    
+ping - make ping pong on uart
+led:x - [1|0] led on arduino
+wait - wait 5 sec with led on    
+t1 - send some water temp
+d1 - send some depth
+
+
+
 so there is some play with.
 Heats down for brilliant work of Thomas_Knauf in publishing pdf about seatalk communication and some information about signal processing.
 2st: command is a treat :)
