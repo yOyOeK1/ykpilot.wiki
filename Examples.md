@@ -29,6 +29,7 @@ If button press and pilot was engaged it sands stand by command
 Led on arduino indicate button status to debug, led on pin 3 is showing pilon assunt status.
 
 On usb terminal help available:
+`
   if( msg == "?"){
     Serial.println(F("-------- help ---------"));
     Serial.println(F("? - for help"));
@@ -45,7 +46,7 @@ On usb terminal help available:
     Serial.println(F("wait - wait 5 sec with led on"));    
     Serial.println(F("t1 - send some water temp"));
     Serial.println(F("d1 - send some depth"));
-
+`
 so there is some play with.
 Heats down for brilliant work of Thomas_Knauf in publishing pdf about seatalk communication and some information about signal processing.
 2st: command is a treat :)
