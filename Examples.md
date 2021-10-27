@@ -17,8 +17,18 @@ TODO -- add link to photo of hardware
 - led (small red)
 
 ### Connections
+- This is a seatalk to ttl
+![](https://github.com/yOyOeK1/ykpilot/blob/ToqttUpdate/hardware/Schematic_Seatalk%20to%20TTL_2021-10-25.png)
+- from TTL converter 
+on arduino pins: SEATALK_RX: 8, SEATALK_TX: 9, BUTTON0: 2, LED0: 3
 
-![This is a seatalk to ttl](https://github.com/yOyOeK1/ykpilot/blob/ToqttUpdate/hardware/Schematic_Seatalk%20to%20TTL_2021-10-25.png)
+### Operation
+After start making hand shake,
+If button press, it send auto command to seatalk
+If button press and pilot was engaged it sands stand by command 
+Led on arduino indicate button status to debug, led on pin 3 is showing pilon assunt status.
+
+
 
 
 
